@@ -1,0 +1,13 @@
+Week 5 - Advanced Data Manipulation with Pandas (Customer Sales Analysis)
+
+Topics covered:
+- Grouping and aggregation (groupby, agg)
+- Filtering with multiple conditions (loc, query)
+- String operations in DataFrames
+- Working with datetime columns (extract year/month/day)
+- Merging and joining datasets (merge, concat)
+- Pivot tables for summarization (pivot_table)
+
+Learning outcome:
+You will be able to perform end-to-end sales analysis: compute monthly totals, identify top customers,
+create pivot tables by product and region, and generate charts for a sales dashboard.
